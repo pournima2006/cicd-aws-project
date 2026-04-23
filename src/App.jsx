@@ -6,6 +6,7 @@ function App() {
 
     return(
       <>
+      <h1>CICD working !!!</h1>
         <UserDetails />
       </>
     );
